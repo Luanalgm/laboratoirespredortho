@@ -1,0 +1,173 @@
+/* Réinitialisation générale */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: linear-gradient(135deg, #eef5f9 0%, #e3edf4 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 60px 20px;
+}
+
+/* Conteneur global centré */
+.linktree-container {
+    width: 100%;
+    max-width: 620px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Section en-tête */
+.header-section {
+    text-align: center;
+    margin-bottom: 35px;
+    width: 100%;
+}
+
+.logo-container {
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo-img {
+    max-width: 220px;
+    height: auto;
+    display: block;
+}
+
+.tagline {
+    font-size: 14px;
+    color: #6a7b8c;
+    font-weight: 400;
+    line-height: 1.5;
+    padding: 0 15px;
+}
+
+/* Zone des boutons */
+.links-list {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Style de base des boutons */
+.link-item {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    background-color: #ffffff;
+    color: #0f2c59;
+    text-decoration: none;
+    padding: 12px 24px; /* Hauteur ajustée pour accueillir l'image */
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 500;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Style spécifique pour la miniature de l'image produit */
+.product-thumb {
+    width: 36px;
+    height: 36px;
+    object-fit: cover; /* Recadre l'image proprement dans le cercle */
+    border-radius: 50%; /* Rend la miniature parfaitement ronde */
+    flex-shrink: 0;
+}
+
+/* Icône pour le bouton du site web */
+.link-item .icon {
+    font-size: 18px;
+    width: 36px;
+    text-align: left;
+    color: #0f2c59;
+    flex-shrink: 0;
+}
+
+/* Alignement du texte au centre du bouton */
+.link-item .text {
+    flex-grow: 1;
+    text-align: center;
+    margin-right: 36px; /* Compense la largeur de la miniature ou de l'icône */
+}
+
+/* Effet au survol des boutons standards */
+.link-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+    background-color: #fafbfc;
+}
+
+/* Style spécifique pour le bouton vert principal en bas */
+.link-item.main-cta {
+    background-color: #3BC49C;
+    color: #ffffff;
+    font-weight: 600;
+    margin-top: 10px;
+    padding: 16px 24px; /* Légèrement plus épais car sans miniature */
+    box-shadow: 0 4px 12px rgba(59, 196, 156, 0.2);
+}
+
+.link-item.main-cta .icon {
+    color: #ffffff;
+}
+
+/* Effet au survol du bouton vert principal */
+.link-item.main-cta:hover {
+    background-color: #32b58e;
+    box-shadow: 0 6px 20px rgba(59, 196, 156, 0.3);
+}
+
+.link-item:active {
+    transform: translateY(0);
+}
+
+/* Pied de page */
+.footer-text {
+    margin-top: 50px;
+    text-align: center;
+    width: 100%;
+}
+
+.footer-text p {
+    font-size: 11px;
+    color: #9ab0c2;
+    letter-spacing: 0.2px;
+}
+
+/* Gestion du responsive sur mobile */
+@media (max-width: 480px) {
+    body {
+        padding: 40px 15px;
+    }
+
+    .logo-img {
+        max-width: 180px;
+    }
+
+    .link-item {
+        padding: 10px 16px;
+        font-size: 13px;
+    }
+
+    .product-thumb {
+        width: 30px;
+        height: 30px;
+    }
+
+    .link-item .text {
+        margin-right: 30px;
+    }
+}
